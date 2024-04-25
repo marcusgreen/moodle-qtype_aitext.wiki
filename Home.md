@@ -6,9 +6,10 @@ The settings can be reached via
 
 admin/settings.php?section=qtypesettingaitext
 
-== Potential new features
-Currently the language of feedback is taken from the users preferred language.
-Could that be changed to a value in either the question or in the quiz?
+## Potential new features
 
-Can the feedback be inserted next to where it is referring to in the submitted question text.
-This is something that can be done in the gapfill per-gap feedback as an illustration, but it might be more complex with aitext. 
+* Set language of feedback from within quiz/question instead of the users preference
+
+* Insert feedback into the response text at the point where it applies
+
+* A list of selectable tested prompts that can be bought in and customised (or used as is)
