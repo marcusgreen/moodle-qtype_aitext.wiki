@@ -9,7 +9,7 @@ admin/settings.php?section=qtypesettingaitext
 ## Moderate before students see feedback
 
 Set the quiz feedback to deferred and click the review options header.
-Uncheck the overall feedback option.
+Uncheck the specific feedback option.
 
 ## Potential new features
 
