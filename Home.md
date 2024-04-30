@@ -6,6 +6,11 @@ The settings can be reached via
 
 admin/settings.php?section=qtypesettingaitext
 
+## Moderate before students see feedback
+
+Set the quiz feedback to deferred and click the review options header.
+Uncheck the overall feedback option.
+
 ## Potential new features
 
 * Set language of feedback from within quiz/question instead of the users preference
