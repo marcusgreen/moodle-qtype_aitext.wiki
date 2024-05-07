@@ -16,10 +16,6 @@ manual grading from the dropdown. Click on Also show questions that have been gr
 
 Go through all the grades and feedback updating where required.
 
-## Roadmap (thinks I intend to do)
-
-* Mobile support
-
 ## Potential new features things that would be nice
 
 * Set language of feedback from within quiz/question instead of the users preference
