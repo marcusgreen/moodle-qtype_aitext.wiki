@@ -5,4 +5,4 @@ https://www.gnu.org/licenses/gpl-3.0.html#license-text
 It requires access to an external Large Language Model (AI System) which defaults to ChatGPT from OpenAI. However I am committed to ensuring it works with as many other systems as possible, with an emphasis on Free/OpenSource systems, e.g. Ollama
 https://github.com/ollama/ollama
 
-This type of technology is not, and in my view cannot be a replacement for feedback from teachers, but it may offer some help in giving almost immediate feedback. Students should be made explic
+This type of technology is not, and in my view cannot be a replacement for feedback from teachers, but it may offer some help in giving almost immediate feedback. Students should be made explicitly aware of the source of the feedback in addition to the disclaimer appended to each item of feedback. 
