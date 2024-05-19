@@ -8,7 +8,6 @@ admin/settings.php?section=qtypesettingaitext
 
 ## Potential new features things that would be nice
 
-* Set language of feedback from within quiz/question instead of the users preference
 
 * Insert feedback into the response text at the point where it applies
 
