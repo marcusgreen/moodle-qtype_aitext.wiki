@@ -8,10 +8,3 @@ https://github.com/marcusgreen/moodle-tool_aiconnect
 
 That plugin is the interface to the AI System and can be used by other plugins.
 
-
-## Potential new features things that would be nice
-
-
-* Insert feedback into the response text at the point where it applies
-
-* A list of selectable tested prompts that can be bought in and customised (or used as is)
