@@ -1,4 +1,8 @@
-Ther reference to "the AI System" is the remote system that uses a Large Language model to create the feedback for a student response. The default AI System is ChatGPT from OpenAI https://chatgpt.com
+Ther reference to "the AI System" is the remote system that uses a Large Language model to create the feedback for a student response. The default AI System is ChatGPT from OpenAI https://chatgpt.com.
+
+If you are new to Moodle quiz this guide may help
+
+https://docs.moodle.org/404/en/Quiz_activity
 
 There are three components to an AIText question.
 
