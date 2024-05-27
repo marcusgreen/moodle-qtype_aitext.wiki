@@ -2,4 +2,4 @@ The quality of feedback is closely related to the quality of the prompt. However
 
 I have had very encouraging results from the LLama3 model and found the hosting from [Groq.com ](https://groq.com/) gives excellent performance and a very reasonable price. So far it has cost me US$0.
 
-The responses from the smallest models under Ollama were not useful
+The responses from the smallest languages I have found not to be useful.
