@@ -1,3 +1,5 @@
+
+![aitext_specific_feedback](https://github.com/marcusgreen/moodle-qtype_aitext/assets/732202/86938830-36ea-4fb2-9701-64996e999187)
 It is possible to set up a quiz so that students do not see the LLM feedback until it has been approved by a teacher.
 
 Set the quiz feedback to deferred and click the review options header. Uncheck the specific feedback option.
