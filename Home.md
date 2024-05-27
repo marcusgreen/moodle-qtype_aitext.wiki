@@ -1,4 +1,6 @@
 
+![cat_picture](https://github.com/marcusgreen/moodle-qtype_aitext/assets/732202/31f426c1-fc1e-444e-ad8a-f883e5138ef4)
+
 <img src="https://github.com/marcusgreen/moodle-qtype_aitext/assets/732202/0af574de-d8cf-4205-bd2b-8ec6d0d53b3d" width="60" height="60" />
 
 
