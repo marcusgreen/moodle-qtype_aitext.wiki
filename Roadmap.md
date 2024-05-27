@@ -2,6 +2,5 @@ I intend to submit the question type to the Moodle.org plugins database once I a
 
 I am constantly reviewing future developments and so far I have these two items in mind.
 
-* Insert feedback into the response text at the point where it applies
 
 * A list of selectable tested prompts that can be bought in and customised (or used as is)
