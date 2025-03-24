@@ -5,6 +5,7 @@
 1. LLM knowledge files
 1. Multiple sample answers
 1. Prompt sharing
+1. AI Speak Voice input
 
 
 Branch for Logging is 
@@ -17,3 +18,8 @@ I give a high priority to ensuring cross llm compatibility so I would want it to
 
 Branch for Multiple sample answers is 
 https://github.com/marcusgreen/moodle-qtype_aitext/tree/multi_response_test
+
+AISpeak code
+https://github.com/marcusgreen/moodle-qtype_aitext/pull/10
+
+
