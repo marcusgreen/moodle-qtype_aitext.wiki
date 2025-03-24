@@ -1,5 +1,7 @@
 ### Roadmap
 
+Some of the items on my roadmap for the Moodle AITExt question type
+
 1. Moodle 5 core ai compatibility
 1. Logging with parsing for prompt injection
 1. LLM knowledge files
