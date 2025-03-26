@@ -8,6 +8,7 @@ Some of the items on my roadmap for the Moodle AITExt question type
 1. Multiple sample answers
 1. Prompt sharing
 1. AI Speak Voice input
+1. Question text slug in prompt
 
 
 Branch for Logging is 
@@ -23,5 +24,9 @@ https://github.com/marcusgreen/moodle-qtype_aitext/tree/multi_response_test
 
 AISpeak code
 https://github.com/marcusgreen/moodle-qtype_aitext/pull/10
+
+Question text slug in prompt
+
+The teacher will be able to cause the text of the question to be inserted into the prompt by adding [questiontext] anywhere in the prompt. It is possible to copy and paste the questiontext at the moment, but it is easy to forget to update it when changed. 
 
 
