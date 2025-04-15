@@ -17,19 +17,23 @@ https://moodle.org/mod/forum/discuss.php?d=203802
 And intend to keep working in this area for the rest of my life.
 
 
-There is a close fork of AIText maintained by mebis-lp
 ### Mebis fork
+
+There is a close fork of AIText maintained by mebis-lp (who have a very interesting ai subsystem comparison to the one in core moodle)
 
 https://github.com/mebis-lp/moodle-qtype_aitext
 
-Who have contributed excellent code in the past and are a source of knowledge should I get hit by "the proverbial bus". Mebis are the people who look after the Moodle for the Bavarian (German) Government schools so they are serious people.
+They have contributed excellent code to AIText in the past and are a source of knowledge should I get hit by "the proverbial bus". Mebis are the people who look after the Moodle for the Bavarian (German) Government schools so they are serious people.
 
+### My recent plugins contributions
 
 On 28 February I had the Driprelease plugin accepted into the plugins database which you can see here
 
 https://tracker.moodle.org/browse/CONTRIB-9723
 
 So I am familiar with the current standards expected.
+
+### Maturing of Moodle core AI
 
 Because the world of Moodle AI plugins is moving quickly there is a risk that being available from the plugins database would generate significant requests for support and I would rather be developing functionality than offering support. If you take a look at the AI Forum at Moodle org you will see that simply getting a link between Moodle and an external AI System can be a challenge. 
 
