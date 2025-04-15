@@ -1,6 +1,6 @@
 ### The Question
 
-Thanks to Marco Lehrefor asking this question in the Moodle.org forums on 15 April 2025
+Thanks to Marco Lehrefor (Educational IT Services, ETH Zurich) asking this question in the Moodle.org forums on 15 April 2025
 
 https://moodle.org/mod/forum/discuss.php?d=455612#p1876743
 
