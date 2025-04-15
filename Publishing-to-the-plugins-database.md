@@ -2,7 +2,7 @@
 
 Thanks to Marco Lehrefor asking this question in the Moodle.org forums on 15 April 2025
 
-https://moodle.org/mod/forum/discuss.php?d=455612
+https://moodle.org/mod/forum/discuss.php?d=455612#p1876743
 
 "do you intend to publish this useful question type "qtype_aitext" on https://moodle.org/plugins ?"
 
