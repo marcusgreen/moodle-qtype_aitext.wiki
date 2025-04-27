@@ -15,6 +15,10 @@ The plugin was discussed on a Moodle Academy seminar which is available on Youtu
 
 https://www.youtube.com/watch?v=JEDTJQ_Ox_8&t=1479s
 
+It is discussed in the Moodle.org forum post
+
+https://moodle.org/mod/forum/discuss.php?d=455612
+
 
 
 ![cat_picture](https://github.com/marcusgreen/moodle-qtype_aitext/assets/732202/31f426c1-fc1e-444e-ad8a-f883e5138ef4)
