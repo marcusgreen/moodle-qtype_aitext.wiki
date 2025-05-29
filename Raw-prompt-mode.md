@@ -1,6 +1,6 @@
 References to **slugs** in this page mean a keyword wrapped in double square braces which will be treated as instructions to the processing of the text.
 
-Currently every prompt in an AI Text question gets some manipulation and "wrapping" before it is delivered to the external LLM. T
+Currently every prompt in an AI Text question gets some manipulation and "wrapping" before it is delivered to the external LLM. 
 
 For example where the prompt is 
 
