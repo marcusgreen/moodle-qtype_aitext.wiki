@@ -13,7 +13,7 @@ This will be wrapped as
 
 This is helpful for people who are novices at prompting but limits what more experienced people can do and also limits what can be done in terms of innovation.
 
-This proposal is for a new slug in the form ``[[raw]]`` which will bypass the wrapping and send the prompt to the external LLM. It will require additional slugs to be processed, including but not limited to ``[[questiontext]]`` and ``[[response]]`` and ``[[language]]``.
+This proposal is for a new slug in the form ``[[raw]]`` which will bypass the wrapping and send the prompt to the external LLM. It will require additional slugs to be processed, including but not limited to ``[[question]]`` and ``[[response]]`` and ``[[userlang]]``.
 
 For this to work it may require additional error trapping to be passed back to the question editing interface, but the main changes should be quite straightforward.
 
