@@ -2,13 +2,16 @@
 
 Some of the items on my roadmap for the Moodle AITExt question type
 
-1. ~~Moodle 5 core ai compatibility~~ (done)
+1. Expert mode
 1. Logging with parsing for prompt injection
 1. LLM knowledge files
-1. ~~Multiple sample responses~~
 1. Prompt sharing
 1. AI Speak Voice input
+1. ~~Multiple sample responses~~
 1. ~~Question text slug in prompt~~ (done)
+1. ~~Moodle 5 core ai compatibility~~ (done)
+
+Expert mode branch
 
 
 Branch for Logging is 
