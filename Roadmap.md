@@ -13,6 +13,9 @@ Some of the items on my roadmap for the Moodle AITExt question type
 
 Expert mode branch
 
+Give the question author full control over the prompt that is sent to the external LLM
+
+https://github.com/marcusgreen/moodle-qtype_aitext/tree/expert_mode
 
 Branch for Logging is 
 https://github.com/marcusgreen/moodle-qtype_aitext/tree/logging
