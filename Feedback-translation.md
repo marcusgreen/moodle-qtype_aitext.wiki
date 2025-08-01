@@ -26,6 +26,6 @@ There is also a "Force langauge" course setting which will effectively set the u
 
 <img width="675" height="149" alt="image" src="https://github.com/user-attachments/assets/5d24df02-90c7-44ac-af6f-5602df36db8a" />
 
-A new Expert mode is currently under development that will allow a question creator to have total control over the prompt that is sent to the edternal AI/LLM. This would allow arbitrary setting of features such as language, but it would require a greater understanding of how to create prompts. This will be entirely optional, probably set by adding a tag such as [[expert]]
+A new Expert mode is currently under development that will allow a question creator to have total control over the prompt that is sent to the edternal AI/LLM. This would allow arbitrary setting of features such as language, but it would require a greater understanding of how to create prompts. This will be entirely optional, probably set by adding a tag such as `[[expert]]`
 
 
