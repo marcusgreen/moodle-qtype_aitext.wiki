@@ -12,7 +12,7 @@ This will be wrapped as
 
 This is helpful for people who are novices at prompting but limits what more experienced people can do and also limits what can be done in terms of innovation.
 
-This proposal is for a new slug in the form ``[[expert]]`` which will bypass the wrapping and send the prompt to the external LLM. It will only work if the prompt includes the  ``[[response]] slug which contains the response from the student``. It will require each prompt to add on any information relating to the response being wrapped in json.
+This proposal is for a new slug in the form ``[[expert]]`` which will bypass the wrapping and send the prompt to the external LLM. It will only work if the prompt includes the  ``[[response]]`` slug which contains the response from the student. It will require each prompt to add on any information relating to the response being wrapped in json.
 
 There will be a new setting called expertmode. By default this is unchecked and the [[expert]] slug will be ignored.
 
