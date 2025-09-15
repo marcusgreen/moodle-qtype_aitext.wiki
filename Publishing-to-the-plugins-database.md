@@ -1,5 +1,11 @@
 ### The Question
 
+The plugin is now available from the Moodle.org plugins database at
+
+https://moodle.org/plugins/qtype_aitext
+
+I am leaving this page here as for historical reference. Acceptance to the plugins database did require some additional tweaks, confirming the value of the process.
+
 Thanks to Marco Lehrefor (Educational IT Services, ETH Zurich) asking this question in the Moodle.org forums on 15 April 2025
 
 https://moodle.org/mod/forum/discuss.php?d=455612#p1876743
