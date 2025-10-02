@@ -23,9 +23,13 @@ And a prompt of
 
 ``[[expert]]`` Given the response ``[[response]]`` to the question ``[[questiontext]]`` give an analysis of the English grammar. 
 
-Given a student response of "Yesterday I go prk", the prompt actually sent to the LLM would be
+And if a student enbters 
 
-Given the response 'Yesterday I go prk' to the question 'Write an English sentence in the past tense' give an analysis of the English grammar.
+"Yesterday I go prk", 
+
+The prompt actually sent to the LLM would be
+
+"Given the response 'Yesterday I go prk' to the question 'Write an English sentence in the past tense' give an analysis of the English grammar."
 
 There will be a new plugin setting called expertmode. By default this is unchecked and the [[expert]] slug will be ignored.
 
