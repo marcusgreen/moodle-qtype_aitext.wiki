@@ -15,9 +15,10 @@ This is helpful for people who are novices at prompting but limits what more exp
 This proposal is for a new slug in the form ``[[expert]]`` which will bypass some of the wrapping and send the prompt to the external LLM. It will only work if the prompt includes the  ``[[response]]`` slug which contains the response from the student. It will require each prompt to add on any information relating to the response being wrapped in json
 ### Example
 
-Given a quesiton text o 
+Given a quesiton text of 
 
 "Write an English sentence in the past tense"
+
 And a prompt of 
 ``[[expert]]`` Given the response '[[response]]' to the question '[[questiontext]]' give an analysis of the English grammar. 
 
