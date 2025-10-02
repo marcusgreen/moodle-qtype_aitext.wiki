@@ -20,7 +20,7 @@ Given a quesiton text of
 "Write an English sentence in the past tense"
 
 And a prompt of 
-``[[expert]]`` Given the response '[[response]]' to the question '[[questiontext]]' give an analysis of the English grammar. 
+``[[expert]]`` Given the response ``[[response]]`` to the question ``[[questiontext]]`` give an analysis of the English grammar. 
 
 Given a student response of "Yesterday I go prk", the prompt actually sent to the LLM would be
 
