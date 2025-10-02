@@ -23,13 +23,15 @@ And a prompt of
 
 ``[[expert]]`` Given the response ``[[response]]`` to the question ``[[questiontext]]`` give an analysis of the English grammar. 
 
-And if a student enbters 
+And if a student enters 
 
 "Yesterday I go prk", 
 
 The prompt actually sent to the LLM would be
 
 "Given the response 'Yesterday I go prk' to the question 'Write an English sentence in the past tense' give an analysis of the English grammar."
+
+Note how there is no reference to json or marking which could be added "by hand" to the prompt.
 
 There will be a new plugin setting called expertmode. By default this is unchecked and the [[expert]] slug will be ignored.
 
