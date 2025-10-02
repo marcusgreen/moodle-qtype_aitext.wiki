@@ -16,7 +16,7 @@ This proposal is for a new slug in the form ``[[expert]]`` which will bypass som
 
 An example of an expert mode prompt might be
 
-[[expert]] Given the response [[response]] to the question [[questiontext] give an analysis of the English grammar. 
+``[[expert]]`` Given the response ``[[response]]`` to the question ``[[questiontext]]`` give an analysis of the English grammar. 
 
 There will be a new plugin setting called expertmode. By default this is unchecked and the [[expert]] slug will be ignored.
 
