@@ -33,5 +33,5 @@ The prompt actually sent to the LLM would be
 
 Note how there is no reference to json or marking which could be added "by hand" to the prompt.
 
-There will be a new plugin setting called expertmode. By default this is unchecked and the [[expert]] slug will be ignored.
+There will be a new plugin setting called expertmode. By default this is unchecked and the ``[[expert]]`` slug will be ignored.
 
