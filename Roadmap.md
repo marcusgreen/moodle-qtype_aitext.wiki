@@ -2,6 +2,7 @@
 
 Some of the items on my roadmap for the Moodle AITExt question type
 
+1. HTML preview of the prompt test preview
 1. Expert mode
 1. Logging with parsing for prompt injection
 1. LLM knowledge files
