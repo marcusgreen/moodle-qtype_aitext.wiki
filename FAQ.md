@@ -9,6 +9,21 @@ AI Text is a Moodle question type that uses an external Large Language Model/AI 
 TL;DR mostly. 
 LLM systems are inherently unreliable, they deliver responses built on statistical analysis of publicly available data. This data will include “well known” but sometimes entirely inaccurate information. They will also embed widely held prejudice,bias and misinformation. For this reason responses should always be regarded as preliminary and with an expectation that some will be misleading and or wrong
 
+
+## I'm sorry, I can't assist with that request.
+
+Thanks to Tom F for this question
+
+https://moodle.org/mod/forum/discuss.php?d=455612#p1889767
+
+This is probably an issue with the LLM (Large Language Model) that is being accessed. They are "non deterministic" meaning the same input can result in different outputs. One reason for the response "I'm sorry, I can't assist with that request." is that the guard rails interpret the prompt as something it should not give an answer to. I have seen it give this response to the most innocuous prompting. 
+
+It would be useful to get a list of typical prompts that get that sort of response. This feature has not been implemented in main yet, but it could help get information on this
+
+https://github.com/marcusgreen/moodle-qtype_aitext/wiki/Prompt-Logging
+
+Also changing to an "uncensored" model might help (not available from OpenAI/ChatGPT to my knowledge).
+
 ## Why use something inherently inaccurate?
 
 Two of the possible benefits of LLM’s for feedback are that it comes quickly and it is mostly correct, plus it can be more correct with improved prompting. This begs the question as to if a quick incorrect answer is better than no answer at all, or a delayed correct answer. 
