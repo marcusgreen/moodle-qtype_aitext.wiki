@@ -7,6 +7,7 @@ Some of the items on my roadmap for the Moodle AITExt question type
 1. Logging with parsing for prompt injection
 1. LLM knowledge files
 1. Prompt sharing
+1. Pre prompted chatbot to help with prompt/question creation
 1. AI Speak Voice input (a branch exists)
 1. ~~Multiple sample responses~~
 1. ~~Question text slug in prompt~~ (done)
