@@ -1,0 +1,2 @@
+The AI Text question type uses an external Large Language Model (LLM) such as ChatGPT to evaluate free text responses from students. It is designed to be easy to use with the minimum requirement is 
+Question text and an AI Prompt. It will also accept an optional Mark scheme. Although it is easy to create trivial questions getting good results from the LLM can take some practice. When a student submits their response it is "wrapped up" in the AI prompt and sent to the local system for evaluation.
