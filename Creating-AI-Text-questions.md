@@ -18,6 +18,8 @@ Although the teacher enters an AI Prompt it is "wrapped" in some additional text
 
 Any HTML is stripped from the student response before it is sent to the AI System so it is not possible to get feedback on formatting such as italics or bold.
 
+LLM systems tend to flaatter so it can be helpful to include a clause requesting obvious nonsense is overlooked. 
+
 
 
 
