@@ -54,8 +54,3 @@ However unlike those costs Inference costs have fallen dramatically over the las
 
 AI Systems can implement a limit on the number of requests they can process within a set amount of time, e.g. X thousand requests per second.  Because of the burst-like nature of quiz responses this could result in hitting this sort of barrier. 
 
-## Will it be in the Plugins database?
-
-I intend to submit it to the Moodle.org plugins database once I consider it sufficiently mature. The need for an external LLM adds a layer of complexity on top of a standard Moodle plugin. I want it to work with a variety of LLM systems and that means getting feedback from “real world use”. It is also necessary to manage expectations as LLM/AI systems are useful but are not “magic”.
-
-
