@@ -10,7 +10,7 @@ admin/settings.php?section=tool_aiconnect
 If No model is selected it will default to the first in the list. The models must match those available from the inference provider For example the OpenAI models can be viewed here
 https://platform.openai.com/docs/models
 
-Models come with different costs so it is worth experimenting with the best price performance combination, though the cost for processing Question prompts is typically quite loe. To get the required string click on the icon related to the model
+Models come with different costs so it is worth experimenting with the best price performance combination, though the cost for processing Question prompts is typically quite low. To get the required string click on the icon related to the model
 
 <img width="626" height="149" alt="image" src="https://github.com/user-attachments/assets/3b5b1ded-f83f-4d21-b083-b0510ac1bd6a" />
 
