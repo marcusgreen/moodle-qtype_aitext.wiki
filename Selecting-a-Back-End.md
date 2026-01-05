@@ -21,4 +21,12 @@ https://moodle.org/plugins/browse.php?list=category&id=90
 
 Note that many 3rd party LLM systems support the OpenAI API standard so it may be possible to access other systems using Ollama and some configuraiton details.
 
-local_ai_manager also supports Gemini
+## Local AI Manager
+
+This is developed by ByCS the Education organisation of the German Bavarian state who support the moodle accounts for over 1.5 million school students. It has been built specifically to meet their requirements but it is a comprehensive and impressive back end and can be run "in paralell" with plugins using the Core AI subsystem.
+
+You can find it here
+https://github.com/bycs-lp/moodle-local_ai_manager
+
+I used an LLM to generate some documentation for it, but treat it with the standard reservations of anything created by an LLM
+https://github.com/marcusgreen/moodle-local_ai_manager/wiki
