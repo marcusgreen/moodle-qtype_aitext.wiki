@@ -1,6 +1,6 @@
-AI Text supports 3 "back ends", the code that actually "talks" to the external LLM. These 
+AI Text supports 3 "back ends", the code that actually "talks" to the external LLM. These are
 
-* Core Moodle
+* Core Moodle AI Subsystem
 * local_ai
 * tool ai_manager
 
